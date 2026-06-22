@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Invitation</title>
+    <script src="mousescript.js"></script>
+</head>
+
+<body>
+
+    <div class="seal-container">
+        <img src="images/seal.png" alt="seal" class="seal" id="sealImg" onclick="playNextVideo()">
+    </div>
+
+    <div id="videoContainer"
+        style="display: none; position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: 1000;"
+        onclick="handleStageClick()">
+
+
+        <video class="animations" id="vid0" muted playsinline preload="auto" poster="images/lastframe2.png"
+            onended="videoFinished()"
+            style="position: absolute; width: 100%; height: 100%; object-fit: cover; display: none;">
+            <source src="videos/real.mp4" type="video/mp4">
+        </video>
+
+    </div>
+
+    <script src="animationplayer.js"></script>
+</body>
+
+</html>
