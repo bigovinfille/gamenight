@@ -1,0 +1,78 @@
+/* mouse fx */
+.star {
+  position: fixed;
+  pointer-events: none;
+   z-index: 9999;
+}
+.star:before,
+.star:after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  content: '\2726';
+  font-size: 9px;
+}
+.star:before {
+  color: transparent;
+  text-shadow: 0 0 3px rgb(250, 250, 174);
+}
+
+
+/* grug */
+body { 
+    background-color: powderblue; 
+    min-height: 100vh; 
+    overflow: hidden; 
+    margin: 0; 
+    padding: 0; 
+    cursor: url("images/cursor1.png") 16 16, auto; /* Fixed: Coordinates must match hotspot */
+    background-image: url("images/letter.png"); 
+    background-size: cover; 
+    background-position: center; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+} 
+
+/* link rules */
+a { 
+    text-decoration: none; 
+    color: inherit;  
+} 
+
+
+/* seal location on index page */
+.seal { 
+    transform: scale(.65); 
+    display: block;
+    transition: transform 0.3s ease; 
+} 
+.seal:hover { 
+    transform: scale(.75); 
+    cursor: url("images/pointer1.png") 16 16, pointer; 
+} 
+ 
+.seal-container { 
+    pointer-events: auto; 
+    margin-left: -1vw; 
+    position: relative;
+} 
+ 
+
+/* animation mp4 position */
+.animations { 
+    display: none; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw; 
+    height: 100vh; 
+    object-fit: cover; 
+    z-index: 999; 
+    cursor: url("images/pointer1.png") 16 16, pointer; 
+    
+}
+
+
+
+
